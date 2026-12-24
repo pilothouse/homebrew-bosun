@@ -4,8 +4,8 @@ cask "bosun" do
   # when it finishes; otherwise take it from the release itself:
   #   shasum -a 256 <(curl -fsSL "$(gh release view v1.0.0 --repo pilothouse/bosun --json assets \
   #     --jq '.assets[]|select(.name=="Bosun.dmg").url')")
-  version "1.8.5"
-  sha256 "336d601db006defc0fb4b02792c4ea479d98478463bfb1babedd90e00df3e4d8"
+  version "1.8.6"
+  sha256 "d6f18b62d9e6ef49cecf86b32de2e4055733ebe305543b3ec30bc99df3907668"
 
   # The asset filename is not versioned, only the tag is. package-app.sh always writes "Bosun.dmg".
   url "https://github.com/pilothouse/bosun/releases/download/v#{version}/Bosun.dmg"
